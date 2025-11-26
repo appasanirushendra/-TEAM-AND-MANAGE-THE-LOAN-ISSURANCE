@@ -1,0 +1,39 @@
+.dashboard-layout {
+  display: flex;
+}
+
+.dashboard-content {
+  flex-grow: 1;
+}
+
+.dashboard-main {
+  padding: 2rem;
+}
+
+.loan-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.section-title {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.applications-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.applications-table th, .applications-table td {
+  border: 1px solid #e0e0e0;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.applications-table th {
+  background-color: #f4f7fa;
+}

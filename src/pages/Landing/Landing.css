@@ -1,0 +1,35 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f4f7fa;
+}
+
+.landing-header h1 {
+  font-size: 2.5rem;
+  color: #0d47a1;
+  margin-bottom: 2rem;
+}
+
+.button-container {
+  display: flex;
+  gap: 2rem;
+}
+
+.login-button {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  color: white;
+  background-color: #1976d2;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: #1565c0;
+}
